@@ -42,4 +42,4 @@
 {"week":"2026-11-09","vix":18.7,"hy_oas":320.0,"ig_oas":89.0,"curve_10y2y":27.0,"spy_dd_1m":-2.4,"kre_dd_3m":-5.3,"recession_risk":16.0,"credit_stress":71.0,"breadth":4.5}
 {"week":"2026-11-16","vix":28.4,"hy_oas":352.0,"ig_oas":94.0,"curve_10y2y":29.0,"spy_dd_1m":-10.7,"kre_dd_3m":-9.2,"recession_risk":16.0,"credit_stress":71.0,"breadth":5.0}
 {"week":"2026-11-23","vix":26.8,"hy_oas":377.0,"ig_oas":99.0,"curve_10y2y":25.0,"spy_dd_1m":-5.3,"kre_dd_3m":-6.5,"recession_risk":16.0,"credit_stress":83.0,"breadth":4.6}
-{"week":"2026-11-30","vix":23.8,"hy_oas":368.0,"ig_oas":97.0,"curve_10y2y":25.0,"spy_dd_1m":-4.3,"kre_dd_3m":-7.4,"recession_risk":16.0,"credit_stress":83.0,"breadth":2.8}
+{"week":"2026-11-30","vix":22.0,"hy_oas":360.0,"ig_oas":96.0,"curve_10y2y":19.0,"spy_dd_1m":-3.6,"kre_dd_3m":-8.5,"recession_risk":16.0,"credit_stress":83.0,"breadth":1.1}
