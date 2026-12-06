@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sourceAsOf": "2026-12-05T15:49:15Z",
-  "generatedAt": "2026-12-05T15:49:22.803423Z",
+  "sourceAsOf": "2026-12-06T15:50:31Z",
+  "generatedAt": "2026-12-06T15:50:42.561517Z",
   "dataAgeHours": 0.0,
   "dataQuality": "CURRENT",
   "regime": "NO BROAD STRESS CONFIRMATION",
@@ -12,9 +12,9 @@
     {
       "indicator": "vix",
       "value": 18.5,
-      "percentile": 55.6,
-      "observationCount": 1291,
-      "fromDate": "2021-12-01",
+      "percentile": 55.7,
+      "observationCount": 1290,
+      "fromDate": "2021-12-02",
       "toDate": "2026-12-03",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -43,8 +43,8 @@
       "indicator": "breadth",
       "value": 2.0,
       "percentile": 86.7,
-      "observationCount": 1258,
-      "fromDate": "2021-12-01",
+      "observationCount": 1257,
+      "fromDate": "2021-12-02",
       "toDate": "2026-12-04",
       "window": "available history, up to five years",
       "interpretation": "High relative to observed history"
@@ -53,8 +53,8 @@
       "indicator": "curve_10y2y",
       "value": 22.0,
       "percentile": 53.2,
-      "observationCount": 1252,
-      "fromDate": "2021-12-01",
+      "observationCount": 1251,
+      "fromDate": "2021-12-02",
       "toDate": "2026-12-04",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -83,11 +83,11 @@
     {
       "indicator": "breadth",
       "headline": "Equal-weight market breadth is historically elevated",
-      "explanation": "Equal-weight market breadth has percentile rank 86.7 among 1258 available dated observations from 2021-12-01 to 2026-12-04; this suggests supportive participation relative to its history.",
+      "explanation": "Equal-weight market breadth has percentile rank 86.7 among 1257 available dated observations from 2021-12-02 to 2026-12-04; this suggests supportive participation relative to its history.",
       "percentile": 86.7,
-      "fromDate": "2021-12-01",
+      "fromDate": "2021-12-02",
       "toDate": "2026-12-04",
-      "observationCount": 1258
+      "observationCount": 1257
     }
   ],
   "divergences": [
@@ -105,7 +105,7 @@
           "indicator": "breadth",
           "value": 2.0,
           "unit": "%",
-          "observedAt": "2026-12-05T15:49:15Z"
+          "observedAt": "2026-12-06T15:50:31Z"
         }
       ]
     },
@@ -120,13 +120,13 @@
           "indicator": "hy_oas",
           "value": 348.0,
           "unit": " bp",
-          "observedAt": "2026-12-05T15:49:15Z"
+          "observedAt": "2026-12-06T15:50:31Z"
         },
         {
           "indicator": "ig_oas",
           "value": 93.0,
           "unit": " bp",
-          "observedAt": "2026-12-05T15:49:15Z"
+          "observedAt": "2026-12-06T15:50:31Z"
         }
       ]
     },
@@ -141,7 +141,7 @@
           "indicator": "vix",
           "value": 18.5,
           "unit": "",
-          "observedAt": "2026-12-05T15:49:15Z"
+          "observedAt": "2026-12-06T15:50:31Z"
         }
       ]
     }
@@ -161,7 +161,7 @@
   ],
   "editorialCommentary": {
     "mode": "AI_CURATED",
-    "sourceAsOf": "2026-12-05T15:49:15Z",
+    "sourceAsOf": "2026-12-06T15:50:31Z",
     "evidenceIds": [
       "historical:hy_oas",
       "historical:breadth",
@@ -169,7 +169,7 @@
     ],
     "paragraphs": [
       "High-yield credit spread has percentile rank 87 among 817 available dated observations from 2023-10-23 to 2026-12-03; this suggests more caution than the history median.",
-      "Equal-weight market breadth has percentile rank 86.7 among 1258 available dated observations from 2021-12-01 to 2026-12-04; this suggests supportive participation relative to its history.",
+      "Equal-weight market breadth has percentile rank 86.7 among 1257 available dated observations from 2021-12-02 to 2026-12-04; this suggests supportive participation relative to its history.",
       "Options markets imply relatively calm conditions. VIX is below the defined watch threshold."
     ],
     "disclaimer": "An evidence selection, not a prediction. Interpretations use provisional thresholds."
