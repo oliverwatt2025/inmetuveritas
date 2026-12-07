@@ -1,71 +1,88 @@
 {
   "schemaVersion": 1,
-  "sourceAsOf": "2026-12-06T15:50:31Z",
-  "generatedAt": "2026-12-06T15:50:42.561517Z",
+  "sourceAsOf": "2026-12-07T19:58:35Z",
+  "generatedAt": "2026-12-07T19:58:46.806004Z",
   "dataAgeHours": 0.0,
   "dataQuality": "CURRENT",
   "regime": "NO BROAD STRESS CONFIRMATION",
   "summary": "The monitored signals do not currently show broad stress; this is not a forecast or assurance.",
-  "changeSummary": "No large changes met the provisional monitoring thresholds in the available daily comparison.",
-  "notableChanges": [],
+  "changeSummary": "Notable changes since the last comparable dated observation: vix +3.2; breadth +1.",
+  "notableChanges": [
+    {
+      "indicator": "vix",
+      "current": 21.7,
+      "previous": 18.5,
+      "delta": 3.2,
+      "previousDate": "2026-12-06",
+      "direction": "higher"
+    },
+    {
+      "indicator": "breadth",
+      "current": 3.0,
+      "previous": 2.0,
+      "delta": 1.0,
+      "previousDate": "2026-12-06",
+      "direction": "higher"
+    }
+  ],
   "historicalContext": [
     {
       "indicator": "vix",
-      "value": 18.5,
-      "percentile": 55.7,
+      "value": 21.7,
+      "percentile": 74.8,
       "observationCount": 1290,
-      "fromDate": "2021-12-02",
-      "toDate": "2026-12-03",
+      "fromDate": "2021-12-03",
+      "toDate": "2026-12-04",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     },
     {
       "indicator": "hy_oas",
-      "value": 348.0,
-      "percentile": 87.0,
-      "observationCount": 817,
+      "value": 355.0,
+      "percentile": 89.5,
+      "observationCount": 818,
       "fromDate": "2023-10-23",
-      "toDate": "2026-12-03",
+      "toDate": "2026-12-04",
       "window": "available history, up to five years",
       "interpretation": "High relative to observed history"
     },
     {
       "indicator": "ig_oas",
-      "value": 93.0,
-      "percentile": 72.0,
-      "observationCount": 816,
+      "value": 94.0,
+      "percentile": 74.9,
+      "observationCount": 817,
       "fromDate": "2023-10-23",
-      "toDate": "2026-12-03",
+      "toDate": "2026-12-04",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     },
     {
       "indicator": "breadth",
-      "value": 2.0,
-      "percentile": 86.7,
+      "value": 3.0,
+      "percentile": 94.0,
       "observationCount": 1257,
-      "fromDate": "2021-12-02",
-      "toDate": "2026-12-04",
+      "fromDate": "2021-12-03",
+      "toDate": "2026-12-07",
       "window": "available history, up to five years",
       "interpretation": "High relative to observed history"
     },
     {
       "indicator": "curve_10y2y",
       "value": 22.0,
-      "percentile": 53.2,
-      "observationCount": 1251,
-      "fromDate": "2021-12-02",
+      "percentile": 53.3,
+      "observationCount": 1250,
+      "fromDate": "2021-12-03",
       "toDate": "2026-12-04",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     },
     {
       "indicator": "kre_dd_3m",
-      "value": -10.1,
-      "percentile": 31.4,
-      "observationCount": 1222,
+      "value": -11.5,
+      "percentile": 24.2,
+      "observationCount": 1223,
       "fromDate": "2022-01-24",
-      "toDate": "2026-12-04",
+      "toDate": "2026-12-07",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     }
@@ -74,24 +91,25 @@
     {
       "indicator": "hy_oas",
       "headline": "High-yield credit spread is historically elevated",
-      "explanation": "High-yield credit spread has percentile rank 87 among 817 available dated observations from 2023-10-23 to 2026-12-03; this suggests more caution than the history median.",
-      "percentile": 87.0,
+      "explanation": "High-yield credit spread has percentile rank 89.5 among 818 available dated observations from 2023-10-23 to 2026-12-04; this suggests more caution than the history median.",
+      "percentile": 89.5,
       "fromDate": "2023-10-23",
-      "toDate": "2026-12-03",
-      "observationCount": 817
+      "toDate": "2026-12-04",
+      "observationCount": 818
     },
     {
       "indicator": "breadth",
       "headline": "Equal-weight market breadth is historically elevated",
-      "explanation": "Equal-weight market breadth has percentile rank 86.7 among 1257 available dated observations from 2021-12-02 to 2026-12-04; this suggests supportive participation relative to its history.",
-      "percentile": 86.7,
-      "fromDate": "2021-12-02",
-      "toDate": "2026-12-04",
+      "explanation": "Equal-weight market breadth has percentile rank 94 among 1257 available dated observations from 2021-12-03 to 2026-12-07; this suggests supportive participation relative to its history.",
+      "percentile": 94.0,
+      "fromDate": "2021-12-03",
+      "toDate": "2026-12-07",
       "observationCount": 1257
     }
   ],
   "divergences": [
-    "High-yield spreads remain below the absolute 400 bp watch threshold, but have percentile rank 87 among observations from 2023-10-23 to 2026-12-03. The level looks contained, but its historical position merits monitoring."
+    "High-yield spreads remain below the absolute 400 bp watch threshold, but have percentile rank 89.5 among observations from 2023-10-23 to 2026-12-04. The level looks contained, but its historical position merits monitoring.",
+    "Broad equal-weight outperformance is unusual in the observed sample; this is supportive participation, not evidence by itself of lower future volatility."
   ],
   "keyFindings": [
     {
@@ -103,9 +121,9 @@
       "evidence": [
         {
           "indicator": "breadth",
-          "value": 2.0,
+          "value": 3.0,
           "unit": "%",
-          "observedAt": "2026-12-06T15:50:31Z"
+          "observedAt": "2026-12-07T19:58:35Z"
         }
       ]
     },
@@ -118,30 +136,15 @@
       "evidence": [
         {
           "indicator": "hy_oas",
-          "value": 348.0,
+          "value": 355.0,
           "unit": " bp",
-          "observedAt": "2026-12-06T15:50:31Z"
+          "observedAt": "2026-12-07T19:58:35Z"
         },
         {
           "indicator": "ig_oas",
-          "value": 93.0,
+          "value": 94.0,
           "unit": " bp",
-          "observedAt": "2026-12-06T15:50:31Z"
-        }
-      ]
-    },
-    {
-      "id": "volatility_calm",
-      "family": "volatility",
-      "severity": "supportive",
-      "headline": "Options markets imply relatively calm conditions",
-      "explanation": "VIX is below the defined watch threshold.",
-      "evidence": [
-        {
-          "indicator": "vix",
-          "value": 18.5,
-          "unit": "",
-          "observedAt": "2026-12-06T15:50:31Z"
+          "observedAt": "2026-12-07T19:58:35Z"
         }
       ]
     }
@@ -161,16 +164,14 @@
   ],
   "editorialCommentary": {
     "mode": "AI_CURATED",
-    "sourceAsOf": "2026-12-06T15:50:31Z",
+    "sourceAsOf": "2026-12-07T19:58:35Z",
     "evidenceIds": [
       "historical:hy_oas",
-      "historical:breadth",
-      "finding:volatility_calm"
+      "divergence:1"
     ],
     "paragraphs": [
-      "High-yield credit spread has percentile rank 87 among 817 available dated observations from 2023-10-23 to 2026-12-03; this suggests more caution than the history median.",
-      "Equal-weight market breadth has percentile rank 86.7 among 1257 available dated observations from 2021-12-02 to 2026-12-04; this suggests supportive participation relative to its history.",
-      "Options markets imply relatively calm conditions. VIX is below the defined watch threshold."
+      "High-yield credit spread has percentile rank 89.5 among 818 available dated observations from 2023-10-23 to 2026-12-04; this suggests more caution than the history median.",
+      "Broad equal-weight outperformance is unusual in the observed sample; this is supportive participation, not evidence by itself of lower future volatility."
     ],
     "disclaimer": "An evidence selection, not a prediction. Interpretations use provisional thresholds."
   }
