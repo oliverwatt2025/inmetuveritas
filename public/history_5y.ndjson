@@ -1,4 +1,3 @@
-{"date":"2021-12-03","vix":30.67,"curve_10y2y":75.0,"spy_dd_1m":-3.47,"breadth":-0.59}
 {"date":"2021-12-06","vix":27.18,"curve_10y2y":78.0,"spy_dd_1m":-2.33,"breadth":-0.71}
 {"date":"2021-12-07","vix":21.89,"curve_10y2y":78.0,"spy_dd_1m":-0.31,"breadth":-1.16}
 {"date":"2021-12-08","vix":19.9,"curve_10y2y":84.0,"spy_dd_1m":-0.04,"breadth":-1.49}
@@ -1295,10 +1294,11 @@
 {"date":"2026-11-24","spy_dd_1m":-6.93,"kre_dd_3m":-7.32,"breadth":4.97,"vix":26.36,"hy_oas":372.0,"ig_oas":98.0,"curve_10y2y":28.0}
 {"date":"2026-11-25","spy_dd_1m":-7.2,"kre_dd_3m":-7.23,"breadth":6.42,"curve_10y2y":24.0,"vix":28.29,"hy_oas":377.0,"ig_oas":99.0}
 {"date":"2026-11-26","vix":26.8,"hy_oas":377.0,"ig_oas":99.0}
-{"date":"2026-11-27","spy_dd_1m":-5.33,"kre_dd_3m":-6.54,"breadth":4.58,"curve_10y2y":25.0,"vix":23.81,"hy_oas":368.0,"ig_oas":97.0}
-{"date":"2026-11-30","spy_dd_1m":-4.42,"kre_dd_3m":-7.77,"breadth":2.74,"vix":21.96,"hy_oas":360.0,"ig_oas":96.0,"curve_10y2y":19.0}
-{"date":"2026-12-01","spy_dd_1m":-3.62,"kre_dd_3m":-8.48,"breadth":1.1,"vix":19.26,"hy_oas":351.0,"ig_oas":95.0,"curve_10y2y":22.0}
-{"date":"2026-12-02","curve_10y2y":21.0,"spy_dd_1m":-3.64,"kre_dd_3m":-9.06,"breadth":2.22,"vix":18.38,"hy_oas":348.0,"ig_oas":94.0}
+{"date":"2026-11-27","spy_dd_1m":-5.33,"kre_dd_3m":-6.54,"breadth":4.58,"curve_10y2y":25.0,"vix":23.76,"hy_oas":368.0,"ig_oas":97.0}
+{"date":"2026-11-30","spy_dd_1m":-4.42,"kre_dd_3m":-7.77,"breadth":2.74,"vix":21.85,"hy_oas":360.0,"ig_oas":96.0,"curve_10y2y":19.0}
+{"date":"2026-12-01","spy_dd_1m":-3.62,"kre_dd_3m":-8.48,"breadth":1.1,"vix":19.08,"hy_oas":351.0,"ig_oas":95.0,"curve_10y2y":22.0}
+{"date":"2026-12-02","curve_10y2y":21.0,"spy_dd_1m":-3.64,"kre_dd_3m":-9.06,"breadth":2.22,"vix":18.21,"hy_oas":348.0,"ig_oas":94.0}
 {"date":"2026-12-03","vix":18.46,"curve_10y2y":22.0,"spy_dd_1m":-3.6,"kre_dd_3m":-10.96,"breadth":2.08,"hy_oas":348.0,"ig_oas":93.0}
 {"date":"2026-12-04","spy_dd_1m":-4.18,"kre_dd_3m":-10.15,"breadth":2.01,"curve_10y2y":22.0,"vix":21.67,"hy_oas":355.0,"ig_oas":94.0}
-{"date":"2026-12-07","spy_dd_1m":-5.36,"kre_dd_3m":-11.49,"breadth":2.96}
+{"date":"2026-12-07","spy_dd_1m":-5.09,"kre_dd_3m":-11.34,"breadth":2.73,"vix":23.26,"hy_oas":363.0,"ig_oas":96.0,"curve_10y2y":22.0}
+{"date":"2026-12-08","spy_dd_1m":-4.79,"kre_dd_3m":-11.7,"breadth":2.35}
