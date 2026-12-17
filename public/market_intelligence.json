@@ -1,22 +1,13 @@
 {
   "schemaVersion": 1,
-  "sourceAsOf": "2026-12-16T17:26:23Z",
-  "generatedAt": "2026-12-16T17:26:34.862150Z",
+  "sourceAsOf": "2026-12-17T13:33:48Z",
+  "generatedAt": "2026-12-17T13:33:55.299049Z",
   "dataAgeHours": 0.0,
   "dataQuality": "CURRENT",
   "regime": "MIXED SIGNALS",
   "summary": "Some measures suggest vulnerability while other market areas remain comparatively resilient.",
-  "changeSummary": "Notable changes since the last comparable dated observation: vix +2.2.",
-  "notableChanges": [
-    {
-      "indicator": "vix",
-      "current": 25.4,
-      "previous": 23.2,
-      "delta": 2.2,
-      "previousDate": "2026-12-15",
-      "direction": "higher"
-    }
-  ],
+  "changeSummary": "No large changes met the provisional monitoring thresholds in the available daily comparison.",
+  "notableChanges": [],
   "historicalContext": [
     {
       "indicator": "vix",
@@ -50,8 +41,8 @@
     },
     {
       "indicator": "breadth",
-      "value": 2.2,
-      "percentile": 88.1,
+      "value": 1.8,
+      "percentile": 83.7,
       "observationCount": 1258,
       "fromDate": "2021-12-13",
       "toDate": "2026-12-16",
@@ -60,11 +51,11 @@
     },
     {
       "indicator": "curve_10y2y",
-      "value": 17.0,
-      "percentile": 50.8,
-      "observationCount": 1251,
+      "value": 19.0,
+      "percentile": 52.0,
+      "observationCount": 1252,
       "fromDate": "2021-12-13",
-      "toDate": "2026-12-15",
+      "toDate": "2026-12-16",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     }
@@ -100,8 +91,8 @@
     {
       "indicator": "breadth",
       "headline": "Equal-weight market breadth is historically elevated",
-      "explanation": "Equal-weight market breadth has percentile rank 88.1 among 1258 available dated observations from 2021-12-13 to 2026-12-16; this suggests supportive participation relative to its history.",
-      "percentile": 88.1,
+      "explanation": "Equal-weight market breadth has percentile rank 83.7 among 1258 available dated observations from 2021-12-13 to 2026-12-16; this suggests supportive participation relative to its history.",
+      "percentile": 83.7,
       "fromDate": "2021-12-13",
       "toDate": "2026-12-16",
       "observationCount": 1258
@@ -122,7 +113,7 @@
           "indicator": "vix",
           "value": 25.4,
           "unit": "",
-          "observedAt": "2026-12-16T17:26:23Z"
+          "observedAt": "2026-12-17T13:33:48Z"
         }
       ]
     },
@@ -135,9 +126,9 @@
       "evidence": [
         {
           "indicator": "breadth",
-          "value": 2.2,
+          "value": 1.8,
           "unit": "%",
-          "observedAt": "2026-12-16T17:26:23Z"
+          "observedAt": "2026-12-17T13:33:48Z"
         }
       ]
     },
@@ -152,13 +143,13 @@
           "indicator": "hy_oas",
           "value": 391.0,
           "unit": " bp",
-          "observedAt": "2026-12-16T17:26:23Z"
+          "observedAt": "2026-12-17T13:33:48Z"
         },
         {
           "indicator": "ig_oas",
           "value": 103.0,
           "unit": " bp",
-          "observedAt": "2026-12-16T17:26:23Z"
+          "observedAt": "2026-12-17T13:33:48Z"
         }
       ]
     }
@@ -177,7 +168,7 @@
   ],
   "editorialCommentary": {
     "mode": "AI_CURATED",
-    "sourceAsOf": "2026-12-16T17:26:23Z",
+    "sourceAsOf": "2026-12-17T13:33:48Z",
     "evidenceIds": [
       "finding:volatility_elevated",
       "divergence:0",
