@@ -1,37 +1,20 @@
 {
   "schemaVersion": 1,
-  "sourceAsOf": "2026-12-19T12:36:14Z",
-  "generatedAt": "2026-12-19T12:36:22.049404Z",
+  "sourceAsOf": "2026-12-20T12:42:32Z",
+  "generatedAt": "2026-12-20T12:42:38.088398Z",
   "dataAgeHours": 0.0,
   "dataQuality": "CURRENT",
   "regime": "INSUFFICIENT CURRENT EVIDENCE",
   "summary": "The available observations are too old or incomplete for a current cross-market conclusion.",
-  "changeSummary": "Notable changes since the last comparable dated observation: hy oas -18; vix -3.4.",
-  "notableChanges": [
-    {
-      "indicator": "hy_oas",
-      "current": 371.0,
-      "previous": 389.0,
-      "delta": -18.0,
-      "previousDate": "2026-12-18",
-      "direction": "lower"
-    },
-    {
-      "indicator": "vix",
-      "current": 20.4,
-      "previous": 23.8,
-      "delta": -3.4,
-      "previousDate": "2026-12-18",
-      "direction": "lower"
-    }
-  ],
+  "changeSummary": "No large changes met the provisional monitoring thresholds in the available daily comparison.",
+  "notableChanges": [],
   "historicalContext": [
     {
       "indicator": "vix",
       "value": 20.4,
       "percentile": 68.3,
-      "observationCount": 1291,
-      "fromDate": "2021-12-15",
+      "observationCount": 1290,
+      "fromDate": "2021-12-16",
       "toDate": "2026-12-17",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -60,8 +43,8 @@
       "indicator": "breadth",
       "value": 0.0,
       "percentile": 55.1,
-      "observationCount": 1258,
-      "fromDate": "2021-12-15",
+      "observationCount": 1257,
+      "fromDate": "2021-12-16",
       "toDate": "2026-12-18",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -70,8 +53,8 @@
       "indicator": "curve_10y2y",
       "value": 17.0,
       "percentile": 50.8,
-      "observationCount": 1252,
-      "fromDate": "2021-12-15",
+      "observationCount": 1251,
+      "fromDate": "2021-12-16",
       "toDate": "2026-12-18",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -112,13 +95,13 @@
           "indicator": "hy_oas",
           "value": 371.0,
           "unit": " bp",
-          "observedAt": "2026-12-19T12:36:14Z"
+          "observedAt": "2026-12-20T12:42:32Z"
         },
         {
           "indicator": "ig_oas",
           "value": 99.0,
           "unit": " bp",
-          "observedAt": "2026-12-19T12:36:14Z"
+          "observedAt": "2026-12-20T12:42:32Z"
         }
       ]
     }
@@ -138,7 +121,7 @@
   ],
   "editorialCommentary": {
     "mode": "AI_CURATED",
-    "sourceAsOf": "2026-12-19T12:36:14Z",
+    "sourceAsOf": "2026-12-20T12:42:32Z",
     "evidenceIds": [
       "historical:hy_oas"
     ],
