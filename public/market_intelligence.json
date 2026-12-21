@@ -1,60 +1,77 @@
 {
   "schemaVersion": 1,
-  "sourceAsOf": "2026-12-20T12:42:32Z",
-  "generatedAt": "2026-12-20T12:42:38.088398Z",
+  "sourceAsOf": "2026-12-21T15:53:11Z",
+  "generatedAt": "2026-12-21T15:53:22.581704Z",
   "dataAgeHours": 0.0,
   "dataQuality": "CURRENT",
-  "regime": "INSUFFICIENT CURRENT EVIDENCE",
-  "summary": "The available observations are too old or incomplete for a current cross-market conclusion.",
-  "changeSummary": "No large changes met the provisional monitoring thresholds in the available daily comparison.",
-  "notableChanges": [],
-  "historicalContext": [
+  "regime": "MIXED SIGNALS",
+  "summary": "Some measures suggest vulnerability while other market areas remain comparatively resilient.",
+  "changeSummary": "Notable changes since the last comparable dated observation: vix -3; breadth -2.6.",
+  "notableChanges": [
     {
       "indicator": "vix",
-      "value": 20.4,
-      "percentile": 68.3,
-      "observationCount": 1290,
-      "fromDate": "2021-12-16",
-      "toDate": "2026-12-17",
-      "window": "available history, up to five years",
-      "interpretation": "Within the middle of observed history"
-    },
-    {
-      "indicator": "hy_oas",
-      "value": 371.0,
-      "percentile": 91.7,
-      "observationCount": 827,
-      "fromDate": "2023-10-23",
-      "toDate": "2026-12-17",
-      "window": "available history, up to five years",
-      "interpretation": "High relative to observed history"
-    },
-    {
-      "indicator": "ig_oas",
-      "value": 99.0,
-      "percentile": 84.4,
-      "observationCount": 826,
-      "fromDate": "2023-10-23",
-      "toDate": "2026-12-17",
-      "window": "available history, up to five years",
-      "interpretation": "High relative to observed history"
+      "current": 17.4,
+      "previous": 20.4,
+      "delta": -3.0,
+      "previousDate": "2026-12-20",
+      "direction": "lower"
     },
     {
       "indicator": "breadth",
-      "value": 0.0,
-      "percentile": 55.1,
-      "observationCount": 1257,
-      "fromDate": "2021-12-16",
+      "current": -2.6,
+      "previous": 0.0,
+      "delta": -2.6,
+      "previousDate": "2026-12-20",
+      "direction": "lower"
+    }
+  ],
+  "historicalContext": [
+    {
+      "indicator": "vix",
+      "value": 17.4,
+      "percentile": 47.3,
+      "observationCount": 1290,
+      "fromDate": "2021-12-17",
       "toDate": "2026-12-18",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     },
     {
+      "indicator": "hy_oas",
+      "value": 365.0,
+      "percentile": 90.6,
+      "observationCount": 828,
+      "fromDate": "2023-10-23",
+      "toDate": "2026-12-18",
+      "window": "available history, up to five years",
+      "interpretation": "High relative to observed history"
+    },
+    {
+      "indicator": "ig_oas",
+      "value": 97.0,
+      "percentile": 81.0,
+      "observationCount": 827,
+      "fromDate": "2023-10-23",
+      "toDate": "2026-12-18",
+      "window": "available history, up to five years",
+      "interpretation": "High relative to observed history"
+    },
+    {
+      "indicator": "breadth",
+      "value": -2.6,
+      "percentile": 11.7,
+      "observationCount": 1257,
+      "fromDate": "2021-12-17",
+      "toDate": "2026-12-21",
+      "window": "available history, up to five years",
+      "interpretation": "Low relative to observed history"
+    },
+    {
       "indicator": "curve_10y2y",
       "value": 17.0,
-      "percentile": 50.8,
-      "observationCount": 1251,
-      "fromDate": "2021-12-16",
+      "percentile": 50.9,
+      "observationCount": 1250,
+      "fromDate": "2021-12-17",
       "toDate": "2026-12-18",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -64,26 +81,56 @@
     {
       "indicator": "hy_oas",
       "headline": "High-yield credit spread is historically elevated",
-      "explanation": "High-yield credit spread has percentile rank 91.7 among 827 available dated observations from 2023-10-23 to 2026-12-17; this suggests more caution than the history median.",
-      "percentile": 91.7,
+      "explanation": "High-yield credit spread has percentile rank 90.6 among 828 available dated observations from 2023-10-23 to 2026-12-18; this suggests more caution than the history median.",
+      "percentile": 90.6,
       "fromDate": "2023-10-23",
-      "toDate": "2026-12-17",
-      "observationCount": 827
+      "toDate": "2026-12-18",
+      "observationCount": 828
     },
     {
       "indicator": "ig_oas",
       "headline": "Investment-grade credit spread is historically elevated",
-      "explanation": "Investment-grade credit spread has percentile rank 84.4 among 826 available dated observations from 2023-10-23 to 2026-12-17; this suggests more caution than the history median.",
-      "percentile": 84.4,
+      "explanation": "Investment-grade credit spread has percentile rank 81 among 827 available dated observations from 2023-10-23 to 2026-12-18; this suggests more caution than the history median.",
+      "percentile": 81.0,
       "fromDate": "2023-10-23",
-      "toDate": "2026-12-17",
-      "observationCount": 826
+      "toDate": "2026-12-18",
+      "observationCount": 827
+    },
+    {
+      "indicator": "breadth",
+      "headline": "Equal-weight market breadth is historically low",
+      "explanation": "Equal-weight market breadth has percentile rank 11.7 among 1257 available dated observations from 2021-12-17 to 2026-12-21; this suggests relatively weak market participation.",
+      "percentile": 11.7,
+      "fromDate": "2021-12-17",
+      "toDate": "2026-12-21",
+      "observationCount": 1257
     }
   ],
   "divergences": [
-    "High-yield spreads remain below the absolute 400 bp watch threshold, but have percentile rank 91.7 among observations from 2023-10-23 to 2026-12-17. The level looks contained, but its historical position merits monitoring."
+    "High-yield spreads remain below the absolute 400 bp watch threshold, but have percentile rank 90.6 among observations from 2023-10-23 to 2026-12-18. The level looks contained, but its historical position merits monitoring."
   ],
   "keyFindings": [
+    {
+      "id": "narrow_leadership",
+      "family": "equities",
+      "severity": "attention",
+      "headline": "Index resilience has narrow participation",
+      "explanation": "Equal-weight equities trail the cap-weighted index even as its recent drawdown remains modest.",
+      "evidence": [
+        {
+          "indicator": "breadth",
+          "value": -2.6,
+          "unit": "%",
+          "observedAt": "2026-12-21T15:53:11Z"
+        },
+        {
+          "indicator": "spy_dd_1m",
+          "value": -0.9,
+          "unit": "%",
+          "observedAt": "2026-12-21T15:53:11Z"
+        }
+      ]
+    },
     {
       "id": "credit_contained",
       "family": "credit",
@@ -93,15 +140,30 @@
       "evidence": [
         {
           "indicator": "hy_oas",
-          "value": 371.0,
+          "value": 365.0,
           "unit": " bp",
-          "observedAt": "2026-12-20T12:42:32Z"
+          "observedAt": "2026-12-21T15:53:11Z"
         },
         {
           "indicator": "ig_oas",
-          "value": 99.0,
+          "value": 97.0,
           "unit": " bp",
-          "observedAt": "2026-12-20T12:42:32Z"
+          "observedAt": "2026-12-21T15:53:11Z"
+        }
+      ]
+    },
+    {
+      "id": "volatility_calm",
+      "family": "volatility",
+      "severity": "supportive",
+      "headline": "Options markets imply relatively calm conditions",
+      "explanation": "VIX is below the defined watch threshold.",
+      "evidence": [
+        {
+          "indicator": "vix",
+          "value": 17.4,
+          "unit": "",
+          "observedAt": "2026-12-21T15:53:11Z"
         }
       ]
     }
@@ -121,12 +183,16 @@
   ],
   "editorialCommentary": {
     "mode": "AI_CURATED",
-    "sourceAsOf": "2026-12-20T12:42:32Z",
+    "sourceAsOf": "2026-12-21T15:53:11Z",
     "evidenceIds": [
-      "historical:hy_oas"
+      "historical:hy_oas",
+      "finding:narrow_leadership",
+      "finding:volatility_calm"
     ],
     "paragraphs": [
-      "High-yield credit spread has percentile rank 91.7 among 827 available dated observations from 2023-10-23 to 2026-12-17; this suggests more caution than the history median."
+      "High-yield credit spread has percentile rank 90.6 among 828 available dated observations from 2023-10-23 to 2026-12-18; this suggests more caution than the history median.",
+      "Index resilience has narrow participation. Equal-weight equities trail the cap-weighted index even as its recent drawdown remains modest.",
+      "Options markets imply relatively calm conditions. VIX is below the defined watch threshold."
     ],
     "disclaimer": "An evidence selection, not a prediction. Interpretations use provisional thresholds."
   }
