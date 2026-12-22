@@ -1,37 +1,20 @@
 {
   "schemaVersion": 1,
-  "sourceAsOf": "2026-12-21T15:53:11Z",
-  "generatedAt": "2026-12-21T15:53:22.581704Z",
+  "sourceAsOf": "2026-12-22T14:26:09Z",
+  "generatedAt": "2026-12-22T14:26:18.361966Z",
   "dataAgeHours": 0.0,
   "dataQuality": "CURRENT",
   "regime": "MIXED SIGNALS",
   "summary": "Some measures suggest vulnerability while other market areas remain comparatively resilient.",
-  "changeSummary": "Notable changes since the last comparable dated observation: vix -3; breadth -2.6.",
-  "notableChanges": [
-    {
-      "indicator": "vix",
-      "current": 17.4,
-      "previous": 20.4,
-      "delta": -3.0,
-      "previousDate": "2026-12-20",
-      "direction": "lower"
-    },
-    {
-      "indicator": "breadth",
-      "current": -2.6,
-      "previous": 0.0,
-      "delta": -2.6,
-      "previousDate": "2026-12-20",
-      "direction": "lower"
-    }
-  ],
+  "changeSummary": "No large changes met the provisional monitoring thresholds in the available daily comparison.",
+  "notableChanges": [],
   "historicalContext": [
     {
       "indicator": "vix",
       "value": 17.4,
-      "percentile": 47.3,
-      "observationCount": 1290,
-      "fromDate": "2021-12-17",
+      "percentile": 47.4,
+      "observationCount": 1289,
+      "fromDate": "2021-12-20",
       "toDate": "2026-12-18",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -58,21 +41,21 @@
     },
     {
       "indicator": "breadth",
-      "value": -2.6,
-      "percentile": 11.7,
-      "observationCount": 1257,
-      "fromDate": "2021-12-17",
+      "value": -2.5,
+      "percentile": 12.9,
+      "observationCount": 1256,
+      "fromDate": "2021-12-20",
       "toDate": "2026-12-21",
       "window": "available history, up to five years",
       "interpretation": "Low relative to observed history"
     },
     {
       "indicator": "curve_10y2y",
-      "value": 17.0,
-      "percentile": 50.9,
+      "value": 16.0,
+      "percentile": 50.5,
       "observationCount": 1250,
-      "fromDate": "2021-12-17",
-      "toDate": "2026-12-18",
+      "fromDate": "2021-12-20",
+      "toDate": "2026-12-21",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     }
@@ -99,11 +82,11 @@
     {
       "indicator": "breadth",
       "headline": "Equal-weight market breadth is historically low",
-      "explanation": "Equal-weight market breadth has percentile rank 11.7 among 1257 available dated observations from 2021-12-17 to 2026-12-21; this suggests relatively weak market participation.",
-      "percentile": 11.7,
-      "fromDate": "2021-12-17",
+      "explanation": "Equal-weight market breadth has percentile rank 12.9 among 1256 available dated observations from 2021-12-20 to 2026-12-21; this suggests relatively weak market participation.",
+      "percentile": 12.9,
+      "fromDate": "2021-12-20",
       "toDate": "2026-12-21",
-      "observationCount": 1257
+      "observationCount": 1256
     }
   ],
   "divergences": [
@@ -119,15 +102,15 @@
       "evidence": [
         {
           "indicator": "breadth",
-          "value": -2.6,
+          "value": -2.5,
           "unit": "%",
-          "observedAt": "2026-12-21T15:53:11Z"
+          "observedAt": "2026-12-22T14:26:09Z"
         },
         {
           "indicator": "spy_dd_1m",
-          "value": -0.9,
+          "value": -1.0,
           "unit": "%",
-          "observedAt": "2026-12-21T15:53:11Z"
+          "observedAt": "2026-12-22T14:26:09Z"
         }
       ]
     },
@@ -142,13 +125,13 @@
           "indicator": "hy_oas",
           "value": 365.0,
           "unit": " bp",
-          "observedAt": "2026-12-21T15:53:11Z"
+          "observedAt": "2026-12-22T14:26:09Z"
         },
         {
           "indicator": "ig_oas",
           "value": 97.0,
           "unit": " bp",
-          "observedAt": "2026-12-21T15:53:11Z"
+          "observedAt": "2026-12-22T14:26:09Z"
         }
       ]
     },
@@ -163,7 +146,7 @@
           "indicator": "vix",
           "value": 17.4,
           "unit": "",
-          "observedAt": "2026-12-21T15:53:11Z"
+          "observedAt": "2026-12-22T14:26:09Z"
         }
       ]
     }
@@ -183,7 +166,7 @@
   ],
   "editorialCommentary": {
     "mode": "AI_CURATED",
-    "sourceAsOf": "2026-12-21T15:53:11Z",
+    "sourceAsOf": "2026-12-22T14:26:09Z",
     "evidenceIds": [
       "historical:hy_oas",
       "finding:narrow_leadership",
