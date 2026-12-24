@@ -1,16 +1,16 @@
 {
-  "asOf": "2026-12-23T15:12:56Z",
+  "asOf": "2026-12-24T15:07:06Z",
   "status": "collected",
   "series": {
     "hy_oas": {
-      "count": 825,
+      "count": 826,
       "earliest": "2023-10-27",
-      "latest": "2026-12-21"
+      "latest": "2026-12-22"
     },
     "ig_oas": {
-      "count": 824,
+      "count": 825,
       "earliest": "2023-10-27",
-      "latest": "2026-12-21"
+      "latest": "2026-12-22"
     }
   },
   "note": "Counts and observation dates only; underlying observations are encrypted and are not published."
