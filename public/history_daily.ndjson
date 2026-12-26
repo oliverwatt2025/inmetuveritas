@@ -321,3 +321,4 @@
 {"date":"2026-12-23","vix":17.0,"hy_oas":357.0,"ig_oas":96.0,"curve_10y2y":17.0,"spy_dd_1m":-1.0,"kre_dd_3m":-18.1,"recession_risk":16.0,"credit_stress":84.0,"breadth":-2.5}
 {"date":"2026-12-24","vix":17.4,"hy_oas":358.0,"ig_oas":97.0,"curve_10y2y":17.0,"spy_dd_1m":-0.6,"kre_dd_3m":-17.7,"recession_risk":16.0,"credit_stress":84.0,"breadth":-1.2}
 {"date":"2026-12-25","vix":15.7,"hy_oas":355.0,"ig_oas":96.0,"curve_10y2y":19.0,"spy_dd_1m":0.0,"kre_dd_3m":-17.0,"recession_risk":16.0,"credit_stress":83.0,"breadth":-2.3}
+{"date":"2026-12-26","vix":15.7,"hy_oas":355.0,"ig_oas":96.0,"curve_10y2y":19.0,"spy_dd_1m":0.0,"kre_dd_3m":-17.0,"recession_risk":16.0,"credit_stress":83.0,"breadth":-2.3}
