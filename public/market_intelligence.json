@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sourceAsOf": "2026-12-26T13:30:29Z",
-  "generatedAt": "2026-12-26T13:30:37.201962Z",
+  "sourceAsOf": "2026-12-27T13:44:04Z",
+  "generatedAt": "2026-12-27T13:44:13.789584Z",
   "dataAgeHours": 0.0,
   "dataQuality": "CURRENT",
   "regime": "MIXED SIGNALS",
@@ -13,8 +13,8 @@
       "indicator": "vix",
       "value": 15.7,
       "percentile": 28.8,
-      "observationCount": 1290,
-      "fromDate": "2021-12-22",
+      "observationCount": 1289,
+      "fromDate": "2021-12-23",
       "toDate": "2026-12-23",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -42,9 +42,9 @@
     {
       "indicator": "breadth",
       "value": -2.3,
-      "percentile": 14.0,
-      "observationCount": 1257,
-      "fromDate": "2021-12-22",
+      "percentile": 14.1,
+      "observationCount": 1256,
+      "fromDate": "2021-12-23",
       "toDate": "2026-12-24",
       "window": "available history, up to five years",
       "interpretation": "Low relative to observed history"
@@ -53,8 +53,8 @@
       "indicator": "curve_10y2y",
       "value": 19.0,
       "percentile": 52.5,
-      "observationCount": 1251,
-      "fromDate": "2021-12-22",
+      "observationCount": 1250,
+      "fromDate": "2021-12-23",
       "toDate": "2026-12-24",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -73,11 +73,11 @@
     {
       "indicator": "breadth",
       "headline": "Equal-weight market breadth is historically low",
-      "explanation": "Equal-weight market breadth has percentile rank 14 among 1257 available dated observations from 2021-12-22 to 2026-12-24; this suggests relatively weak market participation.",
-      "percentile": 14.0,
-      "fromDate": "2021-12-22",
+      "explanation": "Equal-weight market breadth has percentile rank 14.1 among 1256 available dated observations from 2021-12-23 to 2026-12-24; this suggests relatively weak market participation.",
+      "percentile": 14.1,
+      "fromDate": "2021-12-23",
       "toDate": "2026-12-24",
-      "observationCount": 1257
+      "observationCount": 1256
     }
   ],
   "divergences": [
@@ -95,13 +95,13 @@
           "indicator": "breadth",
           "value": -2.3,
           "unit": "%",
-          "observedAt": "2026-12-26T13:30:29Z"
+          "observedAt": "2026-12-27T13:44:04Z"
         },
         {
           "indicator": "spy_dd_1m",
           "value": 0.0,
           "unit": "%",
-          "observedAt": "2026-12-26T13:30:29Z"
+          "observedAt": "2026-12-27T13:44:04Z"
         }
       ]
     },
@@ -116,13 +116,13 @@
           "indicator": "hy_oas",
           "value": 355.0,
           "unit": " bp",
-          "observedAt": "2026-12-26T13:30:29Z"
+          "observedAt": "2026-12-27T13:44:04Z"
         },
         {
           "indicator": "ig_oas",
           "value": 96.0,
           "unit": " bp",
-          "observedAt": "2026-12-26T13:30:29Z"
+          "observedAt": "2026-12-27T13:44:04Z"
         }
       ]
     },
@@ -137,7 +137,7 @@
           "indicator": "vix",
           "value": 15.7,
           "unit": "",
-          "observedAt": "2026-12-26T13:30:29Z"
+          "observedAt": "2026-12-27T13:44:04Z"
         }
       ]
     }
@@ -157,7 +157,7 @@
   ],
   "editorialCommentary": {
     "mode": "AI_CURATED",
-    "sourceAsOf": "2026-12-26T13:30:29Z",
+    "sourceAsOf": "2026-12-27T13:44:04Z",
     "evidenceIds": [
       "finding:narrow_leadership",
       "historical:hy_oas",
