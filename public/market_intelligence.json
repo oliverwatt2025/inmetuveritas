@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "sourceAsOf": "2026-12-28T17:01:02Z",
-  "generatedAt": "2026-12-28T17:01:38.808123Z",
+  "sourceAsOf": "2026-12-29T15:16:00Z",
+  "generatedAt": "2026-12-29T15:16:09.236720Z",
   "dataAgeHours": 0.0,
   "dataQuality": "CURRENT",
-  "regime": "MIXED SIGNALS",
-  "summary": "Some measures suggest vulnerability while other market areas remain comparatively resilient.",
+  "regime": "NO BROAD STRESS CONFIRMATION",
+  "summary": "The monitored signals do not currently show broad stress; this is not a forecast or assurance.",
   "changeSummary": "No large changes met the provisional monitoring thresholds in the available daily comparison.",
   "notableChanges": [],
   "historicalContext": [
     {
       "indicator": "vix",
-      "value": 14.8,
-      "percentile": 20.0,
-      "observationCount": 1289,
+      "value": 15.4,
+      "percentile": 26.4,
+      "observationCount": 1290,
       "fromDate": "2021-12-27",
-      "toDate": "2026-12-24",
+      "toDate": "2026-12-28",
       "window": "available history, up to five years",
-      "interpretation": "Low relative to observed history"
+      "interpretation": "Within the middle of observed history"
     },
     {
       "indicator": "hy_oas",
@@ -41,11 +41,11 @@
     },
     {
       "indicator": "breadth",
-      "value": -1.6,
-      "percentile": 25.0,
-      "observationCount": 1256,
+      "value": -0.9,
+      "percentile": 37.3,
+      "observationCount": 1257,
       "fromDate": "2021-12-27",
-      "toDate": "2026-12-28",
+      "toDate": "2026-12-29",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     },
@@ -53,23 +53,14 @@
       "indicator": "curve_10y2y",
       "value": 19.0,
       "percentile": 52.6,
-      "observationCount": 1249,
+      "observationCount": 1250,
       "fromDate": "2021-12-27",
-      "toDate": "2026-12-24",
+      "toDate": "2026-12-28",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     }
   ],
   "historicalFindings": [
-    {
-      "indicator": "vix",
-      "headline": "VIX is historically low",
-      "explanation": "VIX has percentile rank 20 among 1289 available dated observations from 2021-12-27 to 2026-12-24; this suggests relatively subdued stress pricing.",
-      "percentile": 20.0,
-      "fromDate": "2021-12-27",
-      "toDate": "2026-12-24",
-      "observationCount": 1289
-    },
     {
       "indicator": "hy_oas",
       "headline": "High-yield credit spread is historically elevated",
@@ -85,27 +76,6 @@
   ],
   "keyFindings": [
     {
-      "id": "narrow_leadership",
-      "family": "equities",
-      "severity": "attention",
-      "headline": "Index resilience has narrow participation",
-      "explanation": "Equal-weight equities trail the cap-weighted index even as its recent drawdown remains modest.",
-      "evidence": [
-        {
-          "indicator": "breadth",
-          "value": -1.6,
-          "unit": "%",
-          "observedAt": "2026-12-28T17:01:02Z"
-        },
-        {
-          "indicator": "spy_dd_1m",
-          "value": -0.4,
-          "unit": "%",
-          "observedAt": "2026-12-28T17:01:02Z"
-        }
-      ]
-    },
-    {
       "id": "credit_contained",
       "family": "credit",
       "severity": "supportive",
@@ -116,13 +86,13 @@
           "indicator": "hy_oas",
           "value": 353.0,
           "unit": " bp",
-          "observedAt": "2026-12-28T17:01:02Z"
+          "observedAt": "2026-12-29T15:16:00Z"
         },
         {
           "indicator": "ig_oas",
           "value": 96.0,
           "unit": " bp",
-          "observedAt": "2026-12-28T17:01:02Z"
+          "observedAt": "2026-12-29T15:16:00Z"
         }
       ]
     },
@@ -135,9 +105,9 @@
       "evidence": [
         {
           "indicator": "vix",
-          "value": 14.8,
+          "value": 15.4,
           "unit": "",
-          "observedAt": "2026-12-28T17:01:02Z"
+          "observedAt": "2026-12-29T15:16:00Z"
         }
       ]
     }
@@ -157,16 +127,14 @@
   ],
   "editorialCommentary": {
     "mode": "AI_CURATED",
-    "sourceAsOf": "2026-12-28T17:01:02Z",
+    "sourceAsOf": "2026-12-29T15:16:00Z",
     "evidenceIds": [
-      "finding:narrow_leadership",
-      "historical:vix",
-      "divergence:0"
+      "finding:credit_contained",
+      "finding:volatility_calm"
     ],
     "paragraphs": [
-      "Index resilience has narrow participation. Equal-weight equities trail the cap-weighted index even as its recent drawdown remains modest.",
-      "VIX has percentile rank 20 among 1289 available dated observations from 2021-12-27 to 2026-12-24; this suggests relatively subdued stress pricing.",
-      "High-yield spreads remain below the absolute 400 bp watch threshold, but have percentile rank 87.4 among observations from 2023-10-23 to 2026-12-24. The level looks contained, but its historical position merits monitoring."
+      "Corporate credit spreads remain contained. Both investment-grade and high-yield spreads are below the defined watch thresholds.",
+      "Options markets imply relatively calm conditions. VIX is below the defined watch threshold."
     ],
     "disclaimer": "An evidence selection, not a prediction. Interpretations use provisional thresholds."
   }
