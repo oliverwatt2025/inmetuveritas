@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sourceAsOf": "2026-12-31T14:45:42Z",
-  "generatedAt": "2026-12-31T14:45:51.715670Z",
+  "sourceAsOf": "2027-01-01T15:12:13Z",
+  "generatedAt": "2027-01-01T15:12:22.542207Z",
   "dataAgeHours": 0.0,
   "dataQuality": "CURRENT",
   "regime": "NO BROAD STRESS CONFIRMATION",
@@ -12,39 +12,39 @@
     {
       "indicator": "vix",
       "value": 16.8,
-      "percentile": 40.9,
-      "observationCount": 1292,
-      "fromDate": "2021-12-27",
+      "percentile": 41.0,
+      "observationCount": 1291,
+      "fromDate": "2021-12-28",
       "toDate": "2026-12-30",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     },
     {
       "indicator": "hy_oas",
-      "value": 351.0,
-      "percentile": 86.5,
-      "observationCount": 834,
+      "value": 356.0,
+      "percentile": 88.6,
+      "observationCount": 835,
       "fromDate": "2023-10-23",
-      "toDate": "2026-12-29",
+      "toDate": "2026-12-30",
       "window": "available history, up to five years",
       "interpretation": "High relative to observed history"
     },
     {
       "indicator": "ig_oas",
       "value": 96.0,
-      "percentile": 78.2,
-      "observationCount": 833,
+      "percentile": 78.1,
+      "observationCount": 834,
       "fromDate": "2023-10-23",
-      "toDate": "2026-12-29",
+      "toDate": "2026-12-30",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     },
     {
       "indicator": "breadth",
-      "value": -0.7,
-      "percentile": 40.6,
-      "observationCount": 1259,
-      "fromDate": "2021-12-27",
+      "value": -0.8,
+      "percentile": 38.8,
+      "observationCount": 1258,
+      "fromDate": "2021-12-28",
       "toDate": "2026-12-31",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
@@ -52,10 +52,10 @@
     {
       "indicator": "curve_10y2y",
       "value": 23.0,
-      "percentile": 55.1,
+      "percentile": 55.2,
       "observationCount": 1252,
-      "fromDate": "2021-12-27",
-      "toDate": "2026-12-30",
+      "fromDate": "2021-12-28",
+      "toDate": "2026-12-31",
       "window": "available history, up to five years",
       "interpretation": "Within the middle of observed history"
     }
@@ -64,15 +64,15 @@
     {
       "indicator": "hy_oas",
       "headline": "High-yield credit spread is historically elevated",
-      "explanation": "High-yield credit spread has percentile rank 86.5 among 834 available dated observations from 2023-10-23 to 2026-12-29; this suggests more caution than the history median.",
-      "percentile": 86.5,
+      "explanation": "High-yield credit spread has percentile rank 88.6 among 835 available dated observations from 2023-10-23 to 2026-12-30; this suggests more caution than the history median.",
+      "percentile": 88.6,
       "fromDate": "2023-10-23",
-      "toDate": "2026-12-29",
-      "observationCount": 834
+      "toDate": "2026-12-30",
+      "observationCount": 835
     }
   ],
   "divergences": [
-    "High-yield spreads remain below the absolute 400 bp watch threshold, but have percentile rank 86.5 among observations from 2023-10-23 to 2026-12-29. The level looks contained, but its historical position merits monitoring."
+    "High-yield spreads remain below the absolute 400 bp watch threshold, but have percentile rank 88.6 among observations from 2023-10-23 to 2026-12-30. The level looks contained, but its historical position merits monitoring."
   ],
   "keyFindings": [
     {
@@ -84,15 +84,15 @@
       "evidence": [
         {
           "indicator": "hy_oas",
-          "value": 351.0,
+          "value": 356.0,
           "unit": " bp",
-          "observedAt": "2026-12-31T14:45:42Z"
+          "observedAt": "2027-01-01T15:12:13Z"
         },
         {
           "indicator": "ig_oas",
           "value": 96.0,
           "unit": " bp",
-          "observedAt": "2026-12-31T14:45:42Z"
+          "observedAt": "2027-01-01T15:12:13Z"
         }
       ]
     },
@@ -107,7 +107,7 @@
           "indicator": "vix",
           "value": 16.8,
           "unit": "",
-          "observedAt": "2026-12-31T14:45:42Z"
+          "observedAt": "2027-01-01T15:12:13Z"
         }
       ]
     }
@@ -127,7 +127,7 @@
   ],
   "editorialCommentary": {
     "mode": "AI_CURATED",
-    "sourceAsOf": "2026-12-31T14:45:42Z",
+    "sourceAsOf": "2027-01-01T15:12:13Z",
     "evidenceIds": [
       "finding:credit_contained",
       "finding:volatility_calm"
